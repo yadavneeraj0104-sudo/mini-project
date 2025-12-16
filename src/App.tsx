@@ -11,6 +11,9 @@ import About from "./pages/About";
 import Reviews from "./pages/Reviews";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
+import Offers from "./pages/Offers";
+import Order from "./pages/Order";
+import Checkout from "./pages/Checkout";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -29,6 +32,9 @@ const App = () => (
           <Route path="/reviews" element={<Reviews />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/offers" element={<Offers />} />
+          <Route path="/order" element={<Order />} />
+          <Route path="/checkout" element={<Checkout />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />

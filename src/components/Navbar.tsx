@@ -10,10 +10,12 @@ const Navbar = () => {
   const navLinks = [
     { path: "/", label: "Home" },
     { path: "/menu", label: "Menu" },
+    { path: "/offers", label: "Offers" },
     { path: "/about", label: "About" },
     { path: "/reviews", label: "Reviews" },
     { path: "/gallery", label: "Gallery" },
     { path: "/contact", label: "Contact" },
+    { path: "/order", label: "Order Online" },
   ];
 
   const isActive = (path: string) => location.pathname === path;
